@@ -1555,7 +1555,7 @@ async function abrirFacturaDesdeHistorial(factura){
       return;
     }
     closeModal('overlayHistorial');
-    mostrarFactura(data.items, factura, data.cliente || '', '', data.estado, data.historialAbonos);
+    mostrarFactura(data.items, factura, data.cliente || '', data.telefono || '', data.estado, data.historialAbonos);
   }catch(err){
     showToast('No se pudo conectar con el Sheets.');
   }
